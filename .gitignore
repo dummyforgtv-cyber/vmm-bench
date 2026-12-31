@@ -1,0 +1,16 @@
+# Compiled binaries, kernels, disk images, and build artifacts
+**/bin/
+**/kernel/
+**/images/
+**/seccomp/
+**/seccomp-bpf/
+**/target*/
+**/wt/
+*.ext4
+*.raw
+*.img
+*.tgz
+*.tar.gz
+*.bpf
+__pycache__/
+*.pyc
